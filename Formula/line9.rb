@@ -33,10 +33,10 @@ class Line9 < Formula
     # The archive's single top-level dir (line9-<tag>-<target>/) holds the
     # binary; Homebrew auto-changes into it on unpack, so install from the root.
     bin.install "line9"
-    # Dynamic shell completion (JUM-564):  emits the
+    # Dynamic shell completion (JUM-564): `line9 completions <shell>` emits the
     # re-invocation shim; brew places it on fpath / bash_completion.d so TAB
     # works with zero user steps. Same script part 1 and part 2 share.
-    generate_completions_from_executable(bin/"line9", "completions", shells: [:bash, :zsh, :fish])
+    generate_completions_from_executable(bin/"line9", "completions")
   end
 
   test do
