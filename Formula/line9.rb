@@ -3,7 +3,6 @@
 class Line9 < Formula
   desc "Diagrams for thinking — render Mermaid diagrams from the CLI"
   homepage "https://line9.ai"
-  version "1.3.0"
   # Proprietary; the binary is not open source. See the tap LICENSE.
   license :cannot_represent
 
